@@ -1,0 +1,18 @@
+{
+  "books": [
+    {
+      "title": "Lam giau ",
+      "author": "Sacanana",
+      "year": 2025,
+      "category": 2,
+      "id": "2"
+    },
+    {
+      "id": "4",
+      "title": "Mua flo tu Z-A",
+      "author": "Nailiu",
+      "year": 1190,
+      "category": 42
+    }
+  ]
+}
